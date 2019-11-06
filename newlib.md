@@ -1,3 +1,9 @@
+## Info
+
+```
+nano /path/to/crosstool-ng/.build/xtensa-lx106-elf/build/build-libc/xtensa-lx106-elf/newlib/config.log
+```
+
 ## Configure options
 
 [More info here](https://github.com/redox-os/newlib/blob/master/newlib/README)
