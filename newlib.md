@@ -1,5 +1,7 @@
 ## Configure options
 
+[More info here](https://github.com/redox-os/newlib/blob/master/newlib/README)
+
 ```
 `configure' configures newlib 2.0.0 to adapt to many kinds of systems.
 
