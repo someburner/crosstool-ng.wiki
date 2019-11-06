@@ -3,8 +3,6 @@
 ```
 `configure' configures newlib 2.0.0 to adapt to many kinds of systems.
 
-Usage: /opt/toolchains/sdk2-lwip212-new-ctng/crosstool-ng/.build/xtensa-lx106-elf/src/newlib/newlib/configure [OPTION]... [VAR=VALUE]...
-
 To assign environment variables (e.g., CC, CFLAGS...), specify them as
 VAR=VALUE.  See below for descriptions of some of the useful variables.
 
